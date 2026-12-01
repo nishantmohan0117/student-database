@@ -1,0 +1,68 @@
+[
+    {
+        "roll_no": "101",
+        "name": "Aarav Sharma",
+        "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Computer",
+            "Social Science"
+        ],
+        "marks": [
+            78,
+            92,
+            85,
+            96,
+            81
+        ],
+        "total": 432,
+        "percentage": 86.4,
+        "grade": "A",
+        "result": "Pass"
+    },
+    {
+        "roll_no": "102",
+        "name": "Priya Verma",
+        "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Computer",
+            "Social Science"
+        ],
+        "marks": [
+            88,
+            91,
+            94,
+            97,
+            90
+        ],
+        "total": 460,
+        "percentage": 92.0,
+        "grade": "A+",
+        "result": "Pass"
+    },
+    {
+        "roll_no": "103",
+        "name": "Kabir Singh",
+        "subjects": [
+            "English",
+            "Mathematics",
+            "Science",
+            "Computer",
+            "Social Science"
+        ],
+        "marks": [
+            65,
+            72,
+            58,
+            80,
+            69
+        ],
+        "total": 344,
+        "percentage": 68.8,
+        "grade": "C",
+        "result": "Pass"
+    }
+]
